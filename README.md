@@ -17,9 +17,9 @@ My path has taken me through information security, malware analysis, digital for
 ### Stack
 
 <p>
-  <img src="https://img.shields.io/badge/CrowdStrike_Next--Gen_SIEM-20232A?style=flat-square&logo=crowdstrike&logoColor=E31E24" alt="CrowdStrike Next-Gen SIEM">
-  <img src="https://img.shields.io/badge/Falcon_LogScale-005A9C?style=flat-square" alt="Falcon LogScale">
-  <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk">
+  <img src="https://img.shields.io/badge/CrowdStrike_Next--Gen_SIEM-EC0000?style=flat-square&logo=crowdstrike&logoColor=white" alt="CrowdStrike Next-Gen SIEM">
+  <img src="https://img.shields.io/badge/Falcon_LogScale-EC0000?style=flat-square&logo=crowdstrike&logoColor=white" alt="Falcon LogScale">
+  <img src="https://img.shields.io/badge/Splunk-65A637?style=flat-square&logo=splunk&logoColor=white" alt="Splunk">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" alt="C">
