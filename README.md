@@ -1,4 +1,4 @@
-# OHGUN
+# ![OHGUN](./ohgun-profile-banner.jpg)
 
 **Detection Engineering · Threat Intelligence · Agentic DFIR**
 
