@@ -57,6 +57,14 @@ My fork of [fivetaku/skillers-suda](https://github.com/fivetaku/skillers-suda), 
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
 </p>
 
+**Threat intelligence and MCP tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Model_Context_Protocol-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
+  <img src="https://img.shields.io/badge/VirusTotal-2444FF?style=flat-square&logo=virustotal&logoColor=white" alt="VirusTotal">
+  <img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=black" alt="uv">
+</p>
+
 ## Selected Recognition
 
 - **2021** · CPPG
