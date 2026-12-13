@@ -14,11 +14,21 @@ My path has taken me through information security, malware analysis, digital for
 - Detection and hunting queries for CrowdStrike Next-Gen SIEM and Falcon LogScale
 - Practical security automation and investigation workflows
 
+### Stack
+
+- **Security & DFIR:** Detection engineering · CrowdStrike Next-Gen SIEM · Falcon LogScale · digital forensics
+- **Languages & scripting:** Python · Bash · C
+- **Data & platforms:** pandas · TensorFlow · Linux
+
 ### Selected work
 
 - **[agentic-dart](https://github.com/OHGUN/agentic-dart)** — Exploring an architecture-first agentic approach to digital forensics and incident response. Based on [agentic-dfir](https://github.com/Juwon1405/agentic-dfir).
 - **[Query-Hub](https://github.com/OHGUN/Query-Hub)** — Detection and hunting queries for CrowdStrike Next-Gen SIEM and Falcon LogScale; queries are published to [CQL Hub](https://cql-hub.com/).
 - **[skillers-suda](https://github.com/OHGUN/skillers-suda)** — A fork focused on building skills with an agent team. Based on [fivetaku/skillers-suda](https://github.com/fivetaku/skillers-suda).
+
+### Selected Recognition
+
+**Certifications** — CPPG (2021) · TensorFlow Developer Certificate (2020) · 정보보안기사 (2017)
 
 ---
 
