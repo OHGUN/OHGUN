@@ -16,9 +16,16 @@ My path has taken me through information security, malware analysis, digital for
 
 ### Stack
 
-- **Security & DFIR:** Detection engineering · CrowdStrike Next-Gen SIEM · Falcon LogScale · digital forensics
-- **Languages & scripting:** Python · Bash · C
-- **Data & platforms:** pandas · TensorFlow · Linux
+<p>
+  <img src="https://img.shields.io/badge/CrowdStrike_Next--Gen_SIEM-20232A?style=flat-square&logo=crowdstrike&logoColor=E31E24" alt="CrowdStrike Next-Gen SIEM">
+  <img src="https://img.shields.io/badge/Falcon_LogScale-005A9C?style=flat-square" alt="Falcon LogScale">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+</p>
 
 ### Selected work
 
@@ -28,7 +35,9 @@ My path has taken me through information security, malware analysis, digital for
 
 ### Selected Recognition
 
-**Certifications** — CPPG (2021) · TensorFlow Developer Certificate (2020) · 정보보안기사 (2017)
+- 🎓 **CPPG** · 2021
+- 🏅 **TensorFlow Developer Certificate** · 2020
+- 🛡️ **정보보안기사** · 2017
 
 ---
 
