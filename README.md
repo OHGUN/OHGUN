@@ -1,8 +1,12 @@
 <h1 align="center">OHGUN</h1>
 
-<p align="center"><strong>Security automation · detection engineering · DFIR</strong><br>보안 자동화 · 위협 탐지 · 디지털 포렌식</p>
+<p align="center"><strong>Security automation · Detection engineering · DFIR</strong><br>보안 자동화 · 위협 탐지 · 디지털 포렌식</p>
 
 ---
+
+My path has taken me through information security, malware analysis, digital forensics, and data analysis. Today, I focus on building practical ways to detect, investigate, and respond to threats. I enjoy learning new tools, improving repetitive workflows, and documenting what I learn.
+
+정보보안, 악성코드 분석, 디지털 포렌식, 데이터 분석을 거쳐 지금은 위협 탐지와 조사·대응을 위한 실용적인 방법을 고민합니다. 새로운 도구를 익히고 반복 작업을 개선하며, 배운 내용을 기록하는 것을 좋아합니다.
 
 ### Focus
 
