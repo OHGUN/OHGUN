@@ -19,6 +19,7 @@ My path has taken me through information security, malware analysis, digital for
 <p>
   <img src="https://img.shields.io/badge/CrowdStrike_Next--Gen_SIEM-20232A?style=flat-square&logo=crowdstrike&logoColor=E31E24" alt="CrowdStrike Next-Gen SIEM">
   <img src="https://img.shields.io/badge/Falcon_LogScale-005A9C?style=flat-square" alt="Falcon LogScale">
+  <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" alt="C">
@@ -38,6 +39,8 @@ My path has taken me through information security, malware analysis, digital for
 - 🎓 **CPPG** · 2021
 - 🏅 **TensorFlow Developer Certificate** · 2020
 - 🛡️ **정보보안기사** · 2017
+- 📜 **ISO 27001:2013** · 2018
+- 🏅 **EMC BRS_TA** · 2013
 
 ---
 
